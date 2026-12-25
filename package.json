@@ -1,0 +1,13 @@
+{
+  "name": "e2e-cleanup-interrupt-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "e2e": "e2e run tests/order.e2e.ts",
+    "server": "node server.mjs"
+  },
+  "devDependencies": {
+    "@e2e-dev/web": "0.17.2",
+    "e2e": "0.26.1"
+  }
+}
